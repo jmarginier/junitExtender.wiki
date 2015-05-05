@@ -1,7 +1,8 @@
 1. Import the maven project
 2. call package goal
 3. add ant-junitextender.jar to the lib directory of ant
-4. Add these elements to build ant :
+4. Add these elements to build ant
+``
     //define the doclet
     <property name="javadoc.doclet.path" value="..../lib/ant-junitextender.jar" />
     <property name="javadoc.doclet.class" value="com.junit.utils.DocletXML" />
@@ -31,4 +32,4 @@
     //and finally, call xslt task for transform TESTS-TestSuites-extended.xml to HTML frame
    <xslt in=".../results/TESTS-TestSuites-extended.xml" out=".../TESTS-TestSuites-extended.html" style="transformToHTML.xsl">
 	<param name="TITLE" expression="PROJECT NAME"/>
-   </xslt>
+   </xslt>``

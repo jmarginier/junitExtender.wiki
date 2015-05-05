@@ -1,7 +1,7 @@
-1) Import the maven project
-2) call package goal
-3) add ant-junitextender.jar to the lib directory of ant
-4) Add these elements to build ant :
+1. Import the maven project
+2. call package goal
+3. add ant-junitextender.jar to the lib directory of ant
+4. Add these elements to build ant :
     //define the doclet
     <property name="javadoc.doclet.path" value="..../lib/ant-junitextender.jar" />
     <property name="javadoc.doclet.class" value="com.junit.utils.DocletXML" />
